@@ -1,0 +1,279 @@
+{
+  "updated_at": "2026-12-03T11:59:16.102739Z",
+  "data_version": "4eca83f8a56d9e036c7775fde83931e7253bd4c2",
+  "status": "NOT_CONFIGURED",
+  "validation": {
+    "overall": "FORMAT_ONLY",
+    "clients": {
+      "loon": "PASS_EMPTY",
+      "mihomo": "PASS_EMPTY",
+      "shadowrocket": "PASS_EMPTY"
+    },
+    "aggregate": "PASS_EMPTY"
+  },
+  "services": {
+    "openai": "NOT_CONFIGURED",
+    "anthropic": "NOT_CONFIGURED",
+    "gemini": "NOT_CONFIGURED",
+    "tiktok": "NOT_CONFIGURED",
+    "mega": "NOT_CONFIGURED",
+    "dropbox": "NOT_CONFIGURED",
+    "steam": "NOT_CONFIGURED",
+    "playstation": "NOT_CONFIGURED",
+    "nintendo": "NOT_CONFIGURED",
+    "apple": "NOT_CONFIGURED",
+    "ehentai": "NOT_CONFIGURED",
+    "comic18": "NOT_CONFIGURED",
+    "picacg": "NOT_CONFIGURED",
+    "dmm": "NOT_CONFIGURED"
+  },
+  "data_sources": {
+    "ripestat": "DISABLED",
+    "bgp_he": "DISABLED",
+    "peeringdb": "DISABLED",
+    "routeviews": "DISABLED"
+  },
+  "domain_sources": {
+    "openai": "NOT_CONFIGURED",
+    "anthropic": "NOT_CONFIGURED",
+    "gemini": "NOT_CONFIGURED",
+    "tiktok": "NOT_CONFIGURED",
+    "mega": "NOT_CONFIGURED",
+    "dropbox": "NOT_CONFIGURED",
+    "steam": "NOT_CONFIGURED",
+    "playstation": "NOT_CONFIGURED",
+    "nintendo": "NOT_CONFIGURED",
+    "apple": "NOT_CONFIGURED",
+    "ehentai": "NOT_CONFIGURED",
+    "comic18": "NOT_CONFIGURED",
+    "picacg": "NOT_CONFIGURED",
+    "dmm": "NOT_CONFIGURED"
+  },
+  "files": [
+    {
+      "path": "aggregate/AI.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "aggregate/CloudStorage.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "aggregate/Gaming.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "loon/18Comic.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "loon/Anthropic.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "loon/Apple.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "loon/DMM.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "loon/Dropbox.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "loon/E-Hentai.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "loon/Gemini.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "loon/MEGA.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "loon/Nintendo.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "loon/OpenAI.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "loon/PicACG.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "loon/PlayStation.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "loon/Steam.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "loon/TikTok.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "mihomo/18Comic.yaml",
+      "sha256": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
+      "bytes": 12
+    },
+    {
+      "path": "mihomo/Anthropic.yaml",
+      "sha256": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
+      "bytes": 12
+    },
+    {
+      "path": "mihomo/Apple.yaml",
+      "sha256": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
+      "bytes": 12
+    },
+    {
+      "path": "mihomo/DMM.yaml",
+      "sha256": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
+      "bytes": 12
+    },
+    {
+      "path": "mihomo/Dropbox.yaml",
+      "sha256": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
+      "bytes": 12
+    },
+    {
+      "path": "mihomo/E-Hentai.yaml",
+      "sha256": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
+      "bytes": 12
+    },
+    {
+      "path": "mihomo/Gemini.yaml",
+      "sha256": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
+      "bytes": 12
+    },
+    {
+      "path": "mihomo/MEGA.yaml",
+      "sha256": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
+      "bytes": 12
+    },
+    {
+      "path": "mihomo/Nintendo.yaml",
+      "sha256": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
+      "bytes": 12
+    },
+    {
+      "path": "mihomo/OpenAI.yaml",
+      "sha256": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
+      "bytes": 12
+    },
+    {
+      "path": "mihomo/PicACG.yaml",
+      "sha256": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
+      "bytes": 12
+    },
+    {
+      "path": "mihomo/PlayStation.yaml",
+      "sha256": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
+      "bytes": 12
+    },
+    {
+      "path": "mihomo/Steam.yaml",
+      "sha256": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
+      "bytes": 12
+    },
+    {
+      "path": "mihomo/TikTok.yaml",
+      "sha256": "0b2efabe5f713ed12bd02e9d9b6bee10d365dfd03845745f5ce7805ba44afae4",
+      "bytes": 12
+    },
+    {
+      "path": "shadowrocket/18Comic.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "shadowrocket/Anthropic.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "shadowrocket/Apple.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "shadowrocket/DMM.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "shadowrocket/Dropbox.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "shadowrocket/E-Hentai.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "shadowrocket/Gemini.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "shadowrocket/MEGA.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "shadowrocket/Nintendo.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "shadowrocket/OpenAI.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "shadowrocket/PicACG.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "shadowrocket/PlayStation.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "shadowrocket/Steam.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "shadowrocket/TikTok.list",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    }
+  ]
+}
